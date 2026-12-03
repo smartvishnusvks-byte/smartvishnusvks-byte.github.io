@@ -1,14 +1,8 @@
-[
-    {
-        "relation": [
-            "delegate_permission/common.handle_all_urls"
-        ],
-        "target": {
-            "namespace": "android_app",
-            "package_name": "com.tsr.app",
-            "sha256_cert_fingerprints": [
-                "8B:C3:6C:62:6F:DC:28:A7:4A:95:E6:A6:C0:8E:17:AB:F8:84:CD:EE:CC:FD:79:45:57:4C:73:75:78:0F:D8:BF"
-            ]
-        }
-    }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.smartvishnusvks_byte.twa",
+        "sha256_cert_fingerprints": ["21:2A:4D:E1:86:36:79:FA:DC:2D:17:81:37:C0:25:B2:9A:33:B4:16:2F:F6:B0:B7:38:0A:0E:FA:2E:60:F9:52"]
+      }
+    }]
